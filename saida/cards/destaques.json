@@ -10140,5 +10140,27 @@
    "titulo": "Feminino",
    "texto": "Peça de moda feminina"
   }
+ ],
+ "23298891186": [
+  {
+   "emoji": "📏",
+   "titulo": "Tamanho pequeno",
+   "texto": "Compacta e leve"
+  },
+  {
+   "emoji": "🌙",
+   "titulo": "Formato meia lua",
+   "texto": "Design baguete"
+  },
+  {
+   "emoji": "👗",
+   "titulo": "Alça de ombro",
+   "texto": "Uso no ombro"
+  },
+  {
+   "emoji": "🚚",
+   "titulo": "Envio imediato",
+   "texto": "Pronta para envio"
+  }
  ]
 }
