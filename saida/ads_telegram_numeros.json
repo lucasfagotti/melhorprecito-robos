@@ -1,8 +1,8 @@
 {
- "quando": "2026-11-30",
+ "quando": "2026-12-01",
  "status": "PAUSED",
  "gasto": 20.02,
- "gasto_mes": 12.34,
+ "gasto_mes": 0.0,
  "cliques": 92,
  "membros": 0,
  "custo_por_membro": null,
