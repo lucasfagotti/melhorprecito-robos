@@ -10162,5 +10162,27 @@
    "titulo": "Envio imediato",
    "texto": "Pronta para envio"
   }
+ ],
+ "23998316312": [
+  {
+   "emoji": "📦",
+   "titulo": "Grande capacidade",
+   "texto": "155L, 180L ou 195L"
+  },
+  {
+   "emoji": "🛏️",
+   "titulo": "Para colchas",
+   "texto": "Armazena colchas e roupas"
+  },
+  {
+   "emoji": "🏠",
+   "titulo": "Uso doméstico",
+   "texto": "Ideal para organização em casa"
+  },
+  {
+   "emoji": "🔧",
+   "titulo": "Multifuncional",
+   "texto": "Caixa versátil de armazenamento"
+  }
  ]
 }
