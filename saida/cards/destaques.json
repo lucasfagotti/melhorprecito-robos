@@ -10338,5 +10338,27 @@
    "titulo": "Várias Cores",
    "texto": "Opções de cor disponíveis"
   }
+ ],
+ "12420048197": [
+  {
+   "emoji": "🌿",
+   "titulo": "Algodão",
+   "texto": "Malha de algodão"
+  },
+  {
+   "emoji": "☀️",
+   "titulo": "Verão",
+   "texto": "Ideal para o verão"
+  },
+  {
+   "emoji": "👗",
+   "titulo": "Baby Doll",
+   "texto": "Modelo baby doll"
+  },
+  {
+   "emoji": "🏷️",
+   "titulo": "Promoção",
+   "texto": "Preço em promoção"
+  }
  ]
 }
