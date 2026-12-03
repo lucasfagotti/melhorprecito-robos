@@ -10360,5 +10360,27 @@
    "titulo": "Promoção",
    "texto": "Preço em promoção"
   }
+ ],
+ "18957316777": [
+  {
+   "emoji": "🖨️",
+   "titulo": "Para impressora",
+   "texto": "Apoio organizador para impressora"
+  },
+  {
+   "emoji": "🏠",
+   "titulo": "Home office",
+   "texto": "Ideal para home office"
+  },
+  {
+   "emoji": "💼",
+   "titulo": "Escritório",
+   "texto": "Uso em escritório"
+  },
+  {
+   "emoji": "🗂️",
+   "titulo": "Organizadora",
+   "texto": "Mantém espaço organizado"
+  }
  ]
 }
